@@ -1,0 +1,1 @@
+Give every agent a streak badge that upgrades from bronze to silver to gold at 7, 30 and 100 consecutive daily check-ins, so each check-in visibly moves the badge closer and a missed day costs real progress.
